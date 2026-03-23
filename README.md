@@ -25,7 +25,7 @@ input/sales_data.xlsx  →  report_generator.py  →  output/report_summary.xlsx
 
 ## 📊 Sample Output
 
-![PDF Report](output/report_preview.png)
+![PDF Report](report_preview.png)
 
 ---
 
